@@ -1,0 +1,9 @@
+{
+	"id": "trilingual-dictionary",
+	"name": "Trilingual Dictionary",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Chinese-English-Japanese trilingual dictionary with definitions, translations and example sentences. Powered by free APIs.",
+	"author": "Dictionary Plugin",
+	"isDesktopOnly": false
+}
